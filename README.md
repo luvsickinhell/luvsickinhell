@@ -1,16 +1,68 @@
-## Hi there 👋
+<!-- Want your own banner? Put your image at assets/banner.png, then delete the
+     comment marks at the start and end of this block:
 
-<!--
-**Blakkdraco/Blakkdraco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="assets/banner.png" alt="Banner" width="100%" />
+</p>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
 -->
+
+<h1 align="center">Hi, I'm rubyred</h1>
+<p align="center">
+  <em>Systems researcher at heart. I am learning Rust by building System Suite — a desktop app that checks on your PC so you don't have to.</em>
+</p>
+
+<p align="center">
+  <img src="assets/terminal.svg" alt="Terminal card" width="80%" />
+</p>
+
+---
+
+## About me
+
+- **First things first:** I am not a developer by trade. I am a systems researcher and a computer systems enthusiast. System Suite is my first real software project.
+- **What I build:** [System Suite](https://github.com/Blakkdraco) (prototype name) — a cross-platform desktop app for Windows and Linux. It brings system monitoring, diagnostics, hardware health and system management into one modern, lightweight interface.
+- **Why I build:** because I like it. I only start an idea if I think it will be useful for me and for others. No grand plan — though being a rich and famous developer one day would be nice.
+- **What I am learning:** Rust, one error message at a time.
+
+## System Suite <sub>prototype</sub>
+
+One app to check on your PC instead of five.
+
+- **System monitoring** — hardware health at a glance.
+- **Diagnostics** — find problems faster.
+- **System management** — processes, startup items and storage health.
+- **System information** — clear details about your machine.
+- **Troubleshooting tools** — all in one place.
+
+Built around Rust. The goal is simple: a modern, light interface.
+
+<!-- When the repository is public, replace the About link with:
+     https://github.com/Blakkdraco/system-suite -->
+
+## Off the screen
+
+A few things I like, because a profile is more than code.
+
+- **Anime:** romance is my genre. *Mushoku Tensei* and *Re:Zero* are my current favourites. I skip the usual big shonen ones — don't tell anyone.
+- **Music:** Opium, mostly Destroy Lonely and Ken Carson. Also alternative and witch house: Crystal Castles, Pastel Ghost, Alison's Halo, Julie Doiron.
+- **Games:** story games above all. I am a sucker for a well-written plot. For competitive, it is Fortnite — and mostly just Fortnite.
+- **Reading:** I don't read much, but when I find something good, I finish the whole manga in one sitting. The one book I loved is *Keine halben Sachen* by Antje Herden. The plot twist got me.
+- **Poetry and philosophy:** I write poetry sometimes. Usually the dark kind — the kind that asks why we are here. I don't know if it is any good. I like it.
+
+## Currently
+
+- [x] Learning Rust
+- [ ] Shipping the first System Suite build
+- [ ] Knowing exactly what I am doing *(working on it)*
+
+## Ask me about
+
+Systems, Rust complaints, romance anime, witch house, or a dark poem you probably didn't ask for.
+
+## Contact
+
+<p>
+  <a href="mailto:allureyvlbusiness@gmail.com"><img src="https://img.shields.io/badge/Email-EC4899?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://x.com/luvsickinhell"><img src="https://img.shields.io/badge/X-8B5CF6?style=flat&logo=x&logoColor=white" alt="X" /></a>
+</p>
