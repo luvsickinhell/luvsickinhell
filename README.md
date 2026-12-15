@@ -7,7 +7,7 @@
 
 -->
 
-<h1 align="center">Hi, I'm rubyred</h1>
+<h1 align="center">Hi, I'm ruby*</h1>
 <p align="center">
   <em>independent systems researcher, computer systems enthusiast. linux addict, windows tinkerer, infrastructure & security nerd.</em>
 </p>
@@ -20,9 +20,9 @@
 
 ## About me
 
-- **First things first:** I am not a developer by trade. I am a systems researcher and a computer systems enthusiast. System Suite is my first real software project.
+- **First things first:** I am not a developer by trade. I am a systems researcher and a computer systems enthusiast. SystemSuite is my first real software project.
 - **What I build:** [System Suite](https://github.com/Blakkdraco) (prototype name) — a cross-platform desktop app for Windows and Linux. It brings system monitoring, diagnostics, hardware health and system management into one modern, lightweight interface. (repo not visible as it will remain private until release)
-- **Why I build:** because I like it. I only start an idea if I think it will be useful for me and for others. No grand plan — though being a rich and famous developer one day would be nice.
+- **Why I build:** because I like it. I only start an idea if I think it will be useful for me and for others. No grand plan. though being a rich and famous developer one day would be nice.
 - **What I am learning:** Rust, one error message at a time.
 
 ## System Suite <sub>prototype</sub>
