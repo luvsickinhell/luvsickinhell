@@ -9,7 +9,7 @@
 
 <h1 align="center">Hi, I'm rubyred</h1>
 <p align="center">
-  <em>Systems researcher at heart. I am learning Rust by building System Suite — a desktop app that checks on your PC so you don't have to.</em>
+  <em>independent systems researcher, computer systems enthusiast. linux addict, windows tinkerer, infrastructure & security nerd.</em>
 </p>
 
 <p align="center">
