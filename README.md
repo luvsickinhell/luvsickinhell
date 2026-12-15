@@ -21,7 +21,7 @@
 ## About me
 
 - **Before read the whole thing:** I am not a developer (per say). I am a systems researcher and a computer systems enthusiast. SystemSuite is my first real software project and I don't wanna hear no complaints about it.
-- **What I build:** [System Suite](https://github.com/Blakkdraco) (prototype name) - a cross-platform desktop app for Windows and Linux. It brings system monitoring, diagnostics, hardware health and system management into one modern, lightweight interface. (repo not visible as it will remain private until release)
+- **What I'm building:** [System Suite](https://github.com/Blakkdraco) (prototype name) - a cross-platform desktop app for Windows and Linux. It brings system monitoring, diagnostics, hardware health and system management into one modern, lightweight interface. (repo not visible as it will remain private until release)
 - **Why I build:** because I like it. I only start an idea if I think it will be useful for me and for others. No grand plan. Though being a rich and famous developer one day would be nice.
 - **What I am learning:** Rust, one error message at a time. (barely)
 
