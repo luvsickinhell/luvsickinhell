@@ -1,11 +1,8 @@
-<!-- Want your own banner? Put your image at assets/banner.png, then delete the
-     comment marks at the start and end of this block:
-
 <p align="center">
-  <img src="assets/banner.png" alt="Banner" width="100%" />
+  <img src="assets/banner.jpeg" alt="Banner" width="100%" />
 </p>
 
--->
+
 
 <h1 align="center">Hi, I'm ruby*</h1>
 <p align="center">
