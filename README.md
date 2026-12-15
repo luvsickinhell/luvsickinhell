@@ -40,7 +40,7 @@ Built around Rust. The goal is simple: a modern, light interface.
 <!-- When the repository is public, replace the About link with:
      https://github.com/Blakkdraco/system-suite -->
 
-## Off the screen
+## Personal (cuz why not)
 
 A few things I like, cuz a profile is more than code.
 
