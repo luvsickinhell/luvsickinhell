@@ -20,7 +20,7 @@
 
 ## About me
 
-- **First things first:** I am not a developer by trade. I am a systems researcher and a computer systems enthusiast. SystemSuite is my first real software project.
+- **Before read the whole thing:** I am not a developer (per say). I am a systems researcher and a computer systems enthusiast. SystemSuite is my first real software project and I don't wanna hear no complaints about it.
 - **What I build:** [System Suite](https://github.com/Blakkdraco) (prototype name) - a cross-platform desktop app for Windows and Linux. It brings system monitoring, diagnostics, hardware health and system management into one modern, lightweight interface. (repo not visible as it will remain private until release)
 - **Why I build:** because I like it. I only start an idea if I think it will be useful for me and for others. No grand plan. Though being a rich and famous developer one day would be nice.
 - **What I am learning:** Rust, one error message at a time. (barely)
@@ -29,11 +29,11 @@
 
 One app to check on your PC instead of five.
 
-- **System monitoring** — hardware health at a glance.
-- **Diagnostics** — find problems faster.
-- **System management** — processes, startup items and storage health.
-- **System information** — clear details about your machine.
-- **Troubleshooting tools** — all in one place.
+- **System monitoring** - hardware health at a glance.
+- **Diagnostics** - find problems faster.
+- **System management** - processes, startup items and storage health.
+- **System information** - clear details about your machine.
+- **Troubleshooting tools** - all in one place.
 
 Built around Rust. The goal is simple: a modern, light interface.
 
@@ -42,11 +42,11 @@ Built around Rust. The goal is simple: a modern, light interface.
 
 ## Off the screen
 
-A few things I like, because a profile is more than code.
+A few things I like, cuz a profile is more than code.
 
-- **Anime (because apparently all github users watch anime):** romance is my genre by heart. *Mushoku Tensei* and *Re:Zero* are my current favourites. I skip the usual big shonen ones — don't tell anyone.
-- **Music:** Opium, mostly Destroy Lonely (unreleased) and Ken Carson. Also alternative and witch house: Crystal Castles, Pastel Ghost, Alison's Halo, Julie Doiron, all got a special place in my heart.
-- **Games:** story games above all. I am a sucker for a well-written plot. For competitive, it is Fortnite — and mostly just Fortnite.
+- **Anime (because apparently all github users watch anime):** romance is my genre by heart. *Mushoku Tensei* and *Re:Zero* are my current favourites. Tho I will probably hate your favorite (don't hate me tho thx >.<)
+- **Music:** Opium, mostly Destroy Lonely (unreleased) and Ken Carson. Also alternative and witch house a lot: Crystal Castles, Pastel Ghost, Alison's Halo, Julie Doiron, all got a special place in my heart.
+- **Games:** story games above all. I am a sucker for a well-written plot. For competitive, it is Fortnite, and mostly just Fortnite.
 - **Reading:** I don't read much (pretty much at all), but when I find something good, I finish the whole manga in one sitting. The one book I loved is *Keine halben Sachen* by Antje Herden. The plot twist got me.
 - **Poetry and philosophy:** I write poetry sometimes. Usually the dark kind of stuff, the kind that asks why we are here. I don't know if it is any good but I like it and that is what matters.
 
@@ -58,7 +58,7 @@ A few things I like, because a profile is more than code.
 
 ## Ask me about
 
-Systems, Rust complaints, romance anime, witch house, or a dark poem you probably didn't ask for.
+Systems, romance anime, witch house, or a dark poem you probably didn't ask for.
 
 ## Contact
 
