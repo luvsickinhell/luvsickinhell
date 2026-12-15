@@ -44,8 +44,8 @@ Built around Rust. The goal is simple: a modern, light interface.
 
 A few things I like, because a profile is more than code.
 
-- **Anime (because apparently all geeks watch anime):** romance is my genre by heart. *Mushoku Tensei* and *Re:Zero* are my current favourites. I skip the usual big shonen ones — don't tell anyone.
-- **Music:** Opium, mostly Destroy Lonely and Ken Carson. Also alternative and witch house: Crystal Castles, Pastel Ghost, Alison's Halo, Julie Doiron.
+- **Anime (because apparently all github users watch anime):** romance is my genre by heart. *Mushoku Tensei* and *Re:Zero* are my current favourites. I skip the usual big shonen ones — don't tell anyone.
+- **Music:** Opium, mostly Destroy Lonely (unreleased) and Ken Carson. Also alternative and witch house: Crystal Castles, Pastel Ghost, Alison's Halo, Julie Doiron, all got a special place in my heart.
 - **Games:** story games above all. I am a sucker for a well-written plot. For competitive, it is Fortnite — and mostly just Fortnite.
 - **Reading:** I don't read much (pretty much at all), but when I find something good, I finish the whole manga in one sitting. The one book I loved is *Keine halben Sachen* by Antje Herden. The plot twist got me.
 - **Poetry and philosophy:** I write poetry sometimes. Usually the dark kind of stuff, the kind that asks why we are here. I don't know if it is any good but I like it and that is what matters.
@@ -54,7 +54,7 @@ A few things I like, because a profile is more than code.
 
 - [x] Learning Rust
 - [ ] Shipping the first System Suite build
-- [ ] Knowing exactly what I am doing *(working on it)*
+- [x] Not knowing exactly what I am doing *(working on it)*
 
 ## Ask me about
 
