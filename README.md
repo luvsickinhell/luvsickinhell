@@ -21,9 +21,9 @@
 ## About me
 
 - **First things first:** I am not a developer by trade. I am a systems researcher and a computer systems enthusiast. SystemSuite is my first real software project.
-- **What I build:** [System Suite](https://github.com/Blakkdraco) (prototype name) — a cross-platform desktop app for Windows and Linux. It brings system monitoring, diagnostics, hardware health and system management into one modern, lightweight interface. (repo not visible as it will remain private until release)
-- **Why I build:** because I like it. I only start an idea if I think it will be useful for me and for others. No grand plan. though being a rich and famous developer one day would be nice.
-- **What I am learning:** Rust, one error message at a time.
+- **What I build:** [System Suite](https://github.com/Blakkdraco) (prototype name) - a cross-platform desktop app for Windows and Linux. It brings system monitoring, diagnostics, hardware health and system management into one modern, lightweight interface. (repo not visible as it will remain private until release)
+- **Why I build:** because I like it. I only start an idea if I think it will be useful for me and for others. No grand plan. Though being a rich and famous developer one day would be nice.
+- **What I am learning:** Rust, one error message at a time. (barely)
 
 ## System Suite <sub>prototype</sub>
 
@@ -44,11 +44,11 @@ Built around Rust. The goal is simple: a modern, light interface.
 
 A few things I like, because a profile is more than code.
 
-- **Anime:** romance is my genre. *Mushoku Tensei* and *Re:Zero* are my current favourites. I skip the usual big shonen ones — don't tell anyone.
+- **Anime (because apparently all geeks watch anime):** romance is my genre by heart. *Mushoku Tensei* and *Re:Zero* are my current favourites. I skip the usual big shonen ones — don't tell anyone.
 - **Music:** Opium, mostly Destroy Lonely and Ken Carson. Also alternative and witch house: Crystal Castles, Pastel Ghost, Alison's Halo, Julie Doiron.
 - **Games:** story games above all. I am a sucker for a well-written plot. For competitive, it is Fortnite — and mostly just Fortnite.
-- **Reading:** I don't read much, but when I find something good, I finish the whole manga in one sitting. The one book I loved is *Keine halben Sachen* by Antje Herden. The plot twist got me.
-- **Poetry and philosophy:** I write poetry sometimes. Usually the dark kind — the kind that asks why we are here. I don't know if it is any good. I like it.
+- **Reading:** I don't read much (pretty much at all), but when I find something good, I finish the whole manga in one sitting. The one book I loved is *Keine halben Sachen* by Antje Herden. The plot twist got me.
+- **Poetry and philosophy:** I write poetry sometimes. Usually the dark kind of stuff, the kind that asks why we are here. I don't know if it is any good but I like it and that is what matters.
 
 ## Currently
 
